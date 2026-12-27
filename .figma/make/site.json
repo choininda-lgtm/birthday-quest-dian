@@ -1,0 +1,10 @@
+{
+  "description": "A birthday adventure game challenges puzzle lovers to solve three logic levels and unlock a personalized surprise featuring memory videos, photos, and a heartfelt message.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
