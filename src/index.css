@@ -1472,3 +1472,175 @@ em {
     scroll-behavior: auto !important;
   }
 }
+
+/* =========================================
+   MOBILE RESPONSIVE - BQ BIRTHDAY QUEST
+========================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  /* Dashboard container */
+  .dashboard {
+    width: calc(100% - 32px);
+    max-width: 100%;
+    padding: 36px 0 30px;
+  }
+
+  /* Heading dan mission progress */
+  .dashboard-heading {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+
+  .dashboard-heading > div:first-child {
+    min-width: 0;
+  }
+
+  .dashboard h2 {
+    font-size: clamp(29px, 8vw, 38px);
+    line-height: 1.08;
+    overflow-wrap: break-word;
+  }
+
+  .dashboard-heading p {
+    max-width: 100%;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .mission-ring {
+    width: 70px;
+    height: 70px;
+    flex-shrink: 0;
+  }
+
+  .mission-ring span {
+    top: 44px;
+    font-size: 6px;
+  }
+
+  /* Birthday Quest cards */
+  .level-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    width: 100%;
+  }
+
+  .level-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .level-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .level-number {
+    flex-shrink: 0;
+  }
+
+  .status {
+    font-size: 8px;
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+
+  .level-icon {
+    width: 56px;
+    height: 56px;
+    margin: 26px 0 18px;
+    font-size: 27px;
+  }
+
+  .card-eyebrow {
+    font-size: 9px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  .level-card h3 {
+    font-size: clamp(20px, 6vw, 24px);
+    line-height: 1.2;
+    overflow-wrap: break-word;
+  }
+
+  .level-card p {
+    min-height: 0;
+    margin: 5px 0 18px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  /* Button tidak lagi menempel secara absolut */
+  .level-button {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    min-height: 44px;
+    height: auto;
+    margin-top: auto;
+    padding: 12px;
+    font-size: 10px;
+  }
+
+  /* Dashboard footer */
+  .dashboard-footer {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    line-height: 1.6;
+    font-size: 8px;
+  }
+
+  .dashboard-footer > span {
+    max-width: 60%;
+  }
+}
+
+/* Extra small phones */
+@media (max-width: 360px) {
+  .dashboard {
+    width: calc(100% - 24px);
+  }
+
+  .dashboard-heading {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mission-ring {
+    width: 64px;
+    height: 64px;
+  }
+
+  .mission-ring span {
+    top: 41px;
+  }
+
+  .level-card {
+    padding: 17px;
+  }
+
+  .status {
+    font-size: 7px;
+  }
+}
